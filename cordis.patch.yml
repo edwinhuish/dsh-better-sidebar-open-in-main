@@ -1,0 +1,8 @@
+- insert:
+    # Vendored file-explorer: owns the `dsh:open-file` listener that renders
+    # files as tabs in the MAIN workspace area. Relative path is anchored
+    # beside this patch file (per DSH composition-reference.md).
+    - id: file-explorer
+      name: ./vendor/dsh-plugin-file-explorer/lib/index.js
+    - id: better-sidebar-open-in-main
+      name: '@local/better-sidebar-open-in-main'

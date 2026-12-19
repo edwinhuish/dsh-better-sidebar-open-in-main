@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Better Sidebar: Open in Main Area",
+    "description": "Click a file in Better Sidebar to open it directly in a main-area editor tab; adds an explicit open-in-main row action.",
+    "detail": "docs/DETAIL.md"
+  },
+  "label": "Open in Main Area",
+  "hint": "Double-click a file in the sidebar to open it in the main editor area."
+}

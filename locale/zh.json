@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Better Sidebar：在主区域打开",
+    "description": "在 Better Sidebar 中点击文件即可直接在主区域标签页打开；并在文件行添加「主区打开」按钮。",
+    "detail": "docs/DETAIL.md"
+  },
+  "label": "在主区域打开",
+  "hint": "在侧边栏点击文件，即可在主编辑区打开。"
+}
