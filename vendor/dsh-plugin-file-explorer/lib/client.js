@@ -68,7 +68,12 @@ window.__ModuleLoader__.load({
         // blank-session hero frame: scoped to the center column, normal flow
         ".fe-hero-frame{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}",
         // main-area file hub (native "文件" tab + blank-session frame)
-        ".fe-main-frame{display:flex;flex-direction:column;min-height:0;flex:1;width:100%;height:100%;overflow:hidden;background:var(--dsw-alias-bg-base,#141519)}",
+        // Height is pinned to the conversation scrollport (vars published by
+        // ConversationContent on the scroller, ResizeObserver-maintained):
+        // viewport-height minus composer seat → content total == scrollport →
+        // the page never scrolls and the tab bar stays put. Same fallbacks the
+        // native readers use (100dvh / 152px).
+        ".fe-main-frame{display:flex;flex-direction:column;min-height:0;flex:0 0 auto;width:100%;height:calc(var(--dsh-conversation-viewport-height,100dvh) - var(--dsh-composer-height,152px));overflow:hidden;background:var(--dsw-alias-bg-base,#141519)}",
         // sticky top:0 keeps the tab bar pinned even if an ancestor becomes the
         // scroll container — it never scrolls away with editor content.
         ".fe-main-tabbar{position:sticky;top:0;z-index:5;flex:none;display:flex;align-items:stretch;height:36px;background:var(--dsw-alias-bg-module-platform,#17181c);border-bottom:1px solid var(--dsw-alias-separator-primary,rgba(255,255,255,.07))}",
